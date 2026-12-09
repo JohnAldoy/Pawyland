@@ -18,7 +18,7 @@ const app = express();
 // Allow both local development and deployed frontend
 const allowedOrigins = [
   "http://localhost:5173",
-  "https://pawland-main.onrender.com",
+  "https://pawland-frontend.onrender.com",
 ];
 
 app.use(
